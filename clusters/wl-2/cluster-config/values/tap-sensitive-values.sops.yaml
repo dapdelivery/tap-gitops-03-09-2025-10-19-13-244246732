@@ -1,0 +1,28 @@
+tap_install:
+    sensitive_values:
+        shared:
+            image_registry:
+                project_path: ENC[AES256_GCM,data:OtaksnhtWPAnN3kQLpE1eFg3J3ZxuTCVR8ihzonqZ3Cg0YNwQ8O+YEBIGnyW7VyQRe694PdGmxBTTA2b3Gw=,iv:tidrRJ15E1jJWmqzB3LqfUnUN2i5T25XFBBw+3N0aIQ=,tag:+NcVhhR90kpCKaK5tldmfg==,type:str]
+                secret:
+                    name: ENC[AES256_GCM,data:z0qvlG6S94x+/SzDSiJh03RwDtk=,iv:G5yn4WQxPAzx+rtShN2FP+ykDIsYHBJhiB1smo/n1WE=,tag:zEYaENJbR16T6KO1oTYYkQ==,type:str]
+                    namespace: ENC[AES256_GCM,data:ybxnaiLRyA==,iv:vPmLmOptaL4UouC8YXtM7v43dJYJmtcEEn55n2jxWNo=,tag:5NZEjreMmnelT5JS0iVhQQ==,type:str]
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age140kfw9jqh7d63svrgf8rpjaf8mteg507va4s98pnjtl975qe6stqfpaxvv
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAzRmtXaHpkWkhJdHZxQXZV
+            RkJObnVRbUd1RUcyNTBpTlJXNit4WGdVWTBNClZyYi9RV1NIQ1Z3RU0xMFVjM0VM
+            d3l6WngrYlE4dXBTYjNMRGk3bjZoQkkKLS0tIDk3eVNQQlhqZDlTZm1Vb2pNSWcx
+            d2R4RjJTbnJVa1J0SGl1bjdRUXpBTncKJyMU+FwDd2AVKueFMLpykunOaj2z/s2D
+            1NU8hEK90Q1hV5j+W2R5cjeDolC5drTdiHtMmQGqvnc5uvNbdiGnIA==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2025-09-03T10:22:39Z"
+    mac: ENC[AES256_GCM,data:NO+UEQvP6FUItbnoXl8NAgm1qTDowQgCEn/b1SBqRco2XtnqAO03fOI6AlwmCm/QW9nOPNKgAN9vu8OZ9Owdm0R7eiuZTIi80ljllJRGRh2kJjsB1S35AW4JuaeyvZDi0RM6q1QMp2bvizKjTni+QYBJVkQ0D9Pj+OPV/c8HGkk=,iv:nW6C8SHAC0WnhjGOuJV6rTYHn8AsWz/9ud0aBXP2jRQ=,tag:oINoKUtcNPixRLvWrQW1Bg==,type:str]
+    pgp: []
+    unencrypted_suffix: _unencrypted
+    version: 3.7.3

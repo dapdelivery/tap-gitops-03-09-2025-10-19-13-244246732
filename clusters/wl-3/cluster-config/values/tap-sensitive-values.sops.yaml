@@ -1,0 +1,25 @@
+tap_install:
+    sensitive_values:
+        shared:
+            ingress_domain: ENC[AES256_GCM,data:oH7/LVG4kQVhA28TPtcwiyX6aNDOoQxxBVbsZRuBYg==,iv:agf+q4bQNMqofjbuMO97SmzUz4xQcJKeDlXLOc50/7o=,tag:k2/Habf6rBSyYolig9Nb5Q==,type:str]
+            ingress_issuer: ""
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age140kfw9jqh7d63svrgf8rpjaf8mteg507va4s98pnjtl975qe6stqfpaxvv
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB5Yjd3eEw4YzZPRUNaWFQ1
+            OStOQ1YyYTNGY2p1eXFUNlBvOS81TGdKaEg0ClR3RVhlYytqb2x1R1FOQ20yTUVN
+            RXJab1p1UHBYY0FGUGxCejBoUUE1cW8KLS0tIENJQkphVy9mWENSUmprWHVxY09j
+            ZjVUK0EvaXoyZFhEa0hkbVgwRXptT1kKlLDD7ASpHePtiSDPg71cj+gSR03mmjfj
+            OBFeXKqkRWoaRSdld8013hXxY5BEUBJtPebPlbQkvTSy3vlbu4hkWA==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2025-09-03T10:22:39Z"
+    mac: ENC[AES256_GCM,data:rhriaaKijZlwESqbhc2Hv0okolXG/jGHFOhSp3ceDTYzw1iubRvFrjJ49a5TCMd67YdD/FxsmUKZ2aWaWVYE/u8Y/z5hwoU/zCOixFwxx8uKCTAuY4Q45N6CV6MFHrhY3tWf0PvU2dRwSwE1NiQsMa5qcU/LW1kxA4eUzWpsOeQ=,iv:IibgWMKfKXHT+a0FG4mMjoI7tyTupw7Y4vhMLSM/zhA=,tag:+74GYj6ArvMAwpzSOth9Zw==,type:str]
+    pgp: []
+    unencrypted_suffix: _unencrypted
+    version: 3.7.3

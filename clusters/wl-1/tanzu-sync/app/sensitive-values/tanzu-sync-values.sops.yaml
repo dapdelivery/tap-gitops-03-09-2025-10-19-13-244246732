@@ -1,0 +1,31 @@
+secrets:
+    sops:
+        age_key: ENC[AES256_GCM,data:qsbSkehe8lR3InDlTv6RM6yZy8f9QInaIQWbsUPs2grEKPIP6bI69v/qup8ie92hLupqcP69hh5HU+aSIFLiUgu/dOfvvDG3HTGa,iv:pi1jR/lnSUve6i8A2RBLG+A4xGlKDnI4sqEBgIbuKdQ=,tag:7wTb8dHyyf3Hz+3gIIxdMw==,type:str]
+        registry:
+            hostname: ENC[AES256_GCM,data:HXGJozvEhdsiz1tnfmXgH5Pvrb1Zznu1q1kAHhKRrnqTrsSDV/gy+aThtTI8nw/VhA==,iv:eiMSrge1uVbzD6rig6gd68FvjevXm29QJ0HE75pwtMw=,tag:CemM+hBvztoM4RzIgW1t+Q==,type:str]
+            username: ENC[AES256_GCM,data:ZKGB3PAE,iv:WLSm5M3poqFfR1PsUIaBMDOmtyd0KhFyIssCWVs840Q=,tag:2DIiNsTheaNgncZnWnDdwA==,type:str]
+            password: ENC[AES256_GCM,data:8tu0v3qWKSsSo8BFSk3J9nvtZ+3B2ScshmNzkOiZAqufTABXFFfablgZ8xiINwjASfxsgDOMufuFUKSQYvoW9A==,iv:wc8nsj+A7xhqIZ+0arvbR+/B3LaCzspNDElLVHNBheg=,tag:2g3DnGNkxq75Q0JMr3V7PQ==,type:str]
+        git:
+            basic_auth:
+                username: ENC[AES256_GCM,data:O5eBBmEGui8MWlc=,iv:IPjfv++uXwDLQz74Y6xo1bG0CmTPRJnNv5lPTDde0VU=,tag:YDrlN4Wm0099NbWhnY1pJw==,type:str]
+                password: ENC[AES256_GCM,data:q0TEQPx0OwMvZKTDTo7w04rvAabXVIA2NQ01BjERpQusOP9QIOwRHw==,iv:oyaMQoY5PVp9uGf8fXNGuq2Ummf+HCYxXyciNOqIpG0=,tag:8LHVKFhENRtGzWGDMopVcw==,type:str]
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age140kfw9jqh7d63svrgf8rpjaf8mteg507va4s98pnjtl975qe6stqfpaxvv
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBBSkRIQmM5NUlnR0ZuWHk1
+            WHJYUjBVTlBZU1FTTDVkQ09WV3lubEdBVVE0CmNJUDdGeGR4RTNLNk1kVmJMUWpL
+            ZzdpbFdLL0pBYkxKZHZjaWl0cHI2azgKLS0tIERhSWJqdnZUUmJHN1VqMURSZUtH
+            ek95QmRhOG8xQ2w0RHdEcE9oZ3d5amsK2W84/OEG3DH4WpOuW4wySJlZHhRSzni5
+            2706JlxgCSSVjxhOAeQ67GSC+A8ng+5Rwg+AIVJfOY629VCat1yRfg==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2025-09-03T10:22:39Z"
+    mac: ENC[AES256_GCM,data:Y/Cz1sYSYZYSs66f2CClRQ0ErnhV22caFbFdb4N+F7ZUfa8Ut45kBnzJaFen76w+5Eo4Wv7MOS03uFlKOtgjrPaRvpyV86wRXTsjEay8xrdpIZhhJT2GC+70PtKAHxFhr1a+u2Hq+Md6y9W/KgprIrhRwrlgPm6+h05PEuLi/2o=,iv:98rAs3ACJ60DwgUAxTyIIr45JihSsVa0SyRjj5HVK8g=,tag:03KsRqRTQKog7pQ8U+dMxg==,type:str]
+    pgp: []
+    unencrypted_suffix: _unencrypted
+    version: 3.7.3
